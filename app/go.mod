@@ -17,7 +17,7 @@ require (
 	github.com/spf13/pflag v1.1.0
 	github.com/spf13/viper v1.21.0
 	github.com/wasilak/loggergo v1.12.0
-	github.com/wasilak/otelgo v1.7.0
+	github.com/wasilak/otelgo v1.8.0
 	github.com/wasilak/profilego v1.3.0
 	go.opentelemetry.io/contrib/instrumentation/github.com/labstack/echo/otelecho v0.71.0
 	go.opentelemetry.io/otel v1.48.0
